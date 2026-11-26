@@ -1,0 +1,23 @@
+seed: 2026
+payload_bits: 1024
+snr_db: 8.0
+link:
+  distance_m: 225000000000.0
+  carrier_frequency_hz: 8400000000.0
+  transmit_power_w: 20.0
+  transmit_gain_dbi: 45.0
+  receive_gain_dbi: 60.0
+  system_noise_temperature_k: 25.0
+  noise_bandwidth_hz: 20000.0
+  data_rate_bps: 1000.0
+  pointing_loss_db: 1.0
+  other_losses_db: 0.0
+channel:
+  radial_velocity_m_s: 12000.0
+  radial_acceleration_m_s2: 0.03
+  fading: false
+preamble:
+  m_sequence_order: 5
+modulations:
+  - BPSK
+  - QPSK
